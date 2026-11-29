@@ -1,0 +1,25 @@
+name: 功能建议 / Feature request
+description: 建议新增能力或改善使用体验。
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 你想解决什么问题？ / What problem would this solve?
+      placeholder: 描述你的游玩场景，以及当前哪里不方便。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你期望的体验 / Proposed experience
+      placeholder: 希望玩家怎样使用这个功能？不需要给出技术实现。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 参考、图片或其他想法 / References and context
+    validations:
+      required: false

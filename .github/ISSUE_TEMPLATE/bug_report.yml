@@ -1,0 +1,77 @@
+name: 问题报告 / Bug report
+description: 报告报错、异常效果或显示问题。
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请描述你实际遇到的问题。反馈及附件会公开显示。
+        可先搜索已有问题；日志可通过 https://smapi.io/log 解析后粘贴链接。
+  - type: input
+    id: mod-version
+    attributes:
+      label: 广州塔 Mod 版本 / Mod version
+      placeholder: 例如 1.2.0-beta.4；可从 manifest.json 或 SMAPI 启动信息查看
+    validations:
+      required: true
+  - type: input
+    id: game-smapi-version
+    attributes:
+      label: 游戏与 SMAPI 版本 / Game and SMAPI versions
+      placeholder: 例如 Stardew Valley 1.6.15，SMAPI 4.3.2；不清楚可以说明
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 运行平台 / Platform
+      options:
+        - Windows
+        - macOS
+        - Linux / Steam Deck
+        - 其他 / Other
+    validations:
+      required: true
+  - type: dropdown
+    id: multiplayer
+    attributes:
+      label: 游戏模式 / Game mode
+      options:
+        - 单人 / Single-player
+        - 联机农场主 / Multiplayer host
+        - 联机加入者 / Multiplayer farmhand
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题现象与预期结果 / Actual and expected behavior
+      placeholder: 实际发生了什么？你原本期待怎样？
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1. 进入存档并……
+        2. 点击或触碰……
+        3. 出现……
+        如果偶尔发生、无法稳定复现，也可以说明。
+    validations:
+      required: true
+  - type: input
+    id: log-link
+    attributes:
+      label: SMAPI 日志链接 / SMAPI log link
+      placeholder: https://smapi.io/log/...
+    validations:
+      required: false
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图、相关日志或其他说明 / Attachments and context
+      description: 可以粘贴或拖入截图，或说明其他相关 Mod；不需要上传完整存档。
+    validations:
+      required: false

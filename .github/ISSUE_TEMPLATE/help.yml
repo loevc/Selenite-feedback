@@ -1,0 +1,25 @@
+name: 使用求助 / Help
+description: 询问安装、配置、联机或使用方式。
+title: "[Help] "
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 你需要什么帮助？ / What do you need help with?
+      placeholder: 告诉我们你想做什么，以及卡在哪一步。
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Mod、游戏与 SMAPI 版本 / Versions
+      placeholder: 如果不清楚可以留空，或附 SMAPI 启动截图。
+    validations:
+      required: false
+  - type: textarea
+    id: tried
+    attributes:
+      label: 已尝试的方法、截图或日志 / What you tried and attachments
+    validations:
+      required: false
